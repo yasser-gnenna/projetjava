@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.hotel.ui.controller.MainController"
+            prefWidth="1000" prefHeight="650">
+
+  <left>
+    <VBox styleClass="sidebar">
+      <Label text="Hotel Manager" styleClass="sidebar-title"/>
+      <Button text="Chambres"     styleClass="nav-button" onAction="#showChambres"/>
+      <Button text="Clients"      styleClass="nav-button" onAction="#showClients"/>
+      <Button text="Reservations" styleClass="nav-button" onAction="#showReservations"/>
+      <Button text="Factures"     styleClass="nav-button" onAction="#showFactures"/>
+    </VBox>
+  </left>
+
+  <center>
+    <StackPane fx:id="contentArea" style="-fx-padding: 20;"/>
+  </center>
+
+</BorderPane>
